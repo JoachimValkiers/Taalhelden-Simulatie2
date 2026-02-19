@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 96%;
+    --foreground: 195 50% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 195 50% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 195 50% 15%;
+
+    --primary: 195 60% 22%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 195 15% 92%;
+    --secondary-foreground: 195 60% 22%;
+
+    --muted: 200 10% 90%;
+    --muted-foreground: 200 10% 45%;
+
+    --accent: 195 70% 35%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 15% 82%;
+    --input: 200 15% 82%;
+    --ring: 195 60% 22%;
+
+    --radius: 0.25rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Custom tokens */
+    --section-header: 195 60% 22%;
+    --section-header-foreground: 0 0% 100%;
+    --highlight: 195 70% 35%;
+    --highlight-foreground: 0 0% 100%;
+    --result-bg: 195 20% 96%;
+    --result-border: 195 30% 75%;
+    --info: 195 40% 94%;
+    --info-foreground: 195 60% 22%;
+
+    --font-display: 'Fira Sans', sans-serif;
+    --font-body: 'Fira Sans', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+.section-header {
+  background-color: hsl(var(--section-header));
+  color: hsl(var(--section-header-foreground));
+  padding: 0.875rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.step-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  border: 2px solid hsl(var(--section-header-foreground));
+  font-weight: 600;
+  font-size: 0.875rem;
+  flex-shrink: 0;
+}
